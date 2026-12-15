@@ -1,0 +1,2 @@
+#!/bin/sh
+exec svlogd -tt "${PREFIX:-/data/data/com.termux/files/usr}/var/log/sv/rss-automator"

@@ -1,0 +1,6 @@
+#!/bin/sh
+# Poll every 15 minutes. Adjust the path if the project lives elsewhere.
+while true; do
+  python3 "$HOME/rss-automator/rss_automator.py" --poll
+  sleep 900
+done
